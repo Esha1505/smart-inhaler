@@ -423,16 +423,4 @@ The application stores:
 
 ---
 
-## Author
 
-**Dhanesh Das**
-
-Aspiring AI Engineer | Machine Learning Enthusiast | IoT Developer
-
-**GitHub:** https://github.com/medhaneshdas
-
----
-
-## License
-
-This project is licensed under the MIT License.
